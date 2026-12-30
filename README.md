@@ -25,6 +25,7 @@ Connect an editor, agent or application to [FreeAI](https://www.freeai.com/). St
 | [LiteLLM](docs/litellm.md) | Use the Python adapter or expose a `freeai` proxy alias. |
 | [OpenClaw](docs/openclaw.md) | Use a local [provider plugin](docs/openclaw-plugin.md) or JSON settings, then select a model for one session. |
 | [Roo Code](docs/roo-code.md) | Import a profile in an existing installation. The project has ended support. |
+| [Free Best Router](docs/free-best-router.md) | Enable the opt-in FreeAI provider in the router and use the `free-best` model ID. |
 
 ## Build an application
 
